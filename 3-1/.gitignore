@@ -1,0 +1,7 @@
+# 제출용으로 확인한 캡처는 제출/images에만 둔다.
+.DS_Store
+/*.png
+/*.jpg
+/*.jpeg
+*.blueprint.json
+/작업용/원본/
